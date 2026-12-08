@@ -5,7 +5,7 @@ import { seatbelt } from "@ai-hero/sandcastle/sandboxes/seatbelt";
 // Run this with: npx tsx .sandcastle/main.mts
 // Or add to package.json scripts: "sandcastle": "npx tsx .sandcastle/main.mts"
 
-await run({
+const result = await run({
   agent: opencode("illuwa/gpt-6.1-sol", {
     config: {
       provider: {
@@ -22,5 +22,8 @@ await run({
     },
   }),
   sandbox: seatbelt(),
+  branchStrategy: { type : "branch" , branch : "agent/goodbye" },
   promptFile: "./.sandcastle/prompt.md",
 });
+
+console.log(result.branch, result.commits.length, result.preservedWorktreePath);

@@ -5,7 +5,7 @@
 
 # Task
 
-Seatbelt 샌드박스 안에서 Hello.md 를 쓰세요. 인사를 쓰고 커밋하세요.
+Seatbelt 샌드박스 안에서 GOODBYE.md 를 쓰세요. 인사를 쓰고 커밋하세요.
 
 # Done
 
