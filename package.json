@@ -4,13 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "night": "dotenvx run -f .sandcastle/night.env -- npx tsx .sandcastle/night.mts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@ai-hero/sandcastle": "^0.19.0"
+    "@ai-hero/sandcastle": "^0.19.0",
+    "@dotenvx/dotenvx": "^2.38.2"
   }
 }

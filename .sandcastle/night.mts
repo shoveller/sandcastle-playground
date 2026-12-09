@@ -30,7 +30,7 @@ for (const issue of issues.filter((i) => ONLY === undefined || i.number === ONLY
   const result = await run({
     name: `#${issue.number}`,
     cwd: CLIENT_REPO,
-    agent: opencode("illuwa/gpt-6.1-sol", {
+    agent: opencode("illuwa/openai/gpt-6.1-sol", {
       config: {
         provider: {
           illuwa: {
@@ -40,7 +40,7 @@ for (const issue of issues.filter((i) => ONLY === undefined || i.number === ONLY
               baseURL: "https://models.illuwa.click/v1",
               apiKey: "{env:ILLUWA_API_KEY}",
             },
-            models: { "gpt-6.1-sol": { name: "gpt-6.1-sol" } },
+            models: { "openai/gpt-6.1-sol": { name: "gpt-6.1-sol" } },
           },
         },
       },

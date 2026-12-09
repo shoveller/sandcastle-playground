@@ -26,7 +26,7 @@ const { total } = require("../cart");
 assert.strictEqual(total([{ price: 1000, qty: 3 }]), 3000);
 console.log("cart tests passed");
 EOF
-mkdir .sandcastle && echo "ILLUWA_API_KEY=" > .sandcastle/.env
+mkdir .sandcastle && printf "%s\n" "# 값은 비워 둔다. runner(npm run night)가 dotenvx로 rbw에서 채운다." "ILLUWA_API_KEY=" > .sandcastle/.env
 printf '.sandcastle/.env\n.sandcastle/logs/\n.sandcastle/worktrees/\n' > .gitignore
 git add -A && git -c commit.gpgsign=false commit -qm "acme-shop: initial"
 git clone -q --bare . "$L/client-shop-origin.git"
